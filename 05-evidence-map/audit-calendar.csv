@@ -1,0 +1,26 @@
+Month,Timing,Activity,Framework(s),Type,Evidence IDs,Owner
+2027-01,w/c 11 Jan,Q4 2026 user access reviews closed; ASV external scan (Q1),SOC 2; ISO 27001; PCI DSS,Control activity,EV-09; EV-15,IT Service Manager
+2027-01,w/c 18 Jan,ISMS management review (inputs include internal audit results and risk register),ISO 27001,Governance,EV-04; EV-02,Head of Information Security
+2027-01,29 Jan,SoA and risk treatment plan re-approved before recertification,ISO 27001,Evidence collection,EV-03; EV-02,Information Security & GRC Manager
+2027-02,w/c 1 Feb,Recertification audit pre-read pack sent to certification body,ISO 27001,Evidence collection,EV-01; EV-03; EV-04,Information Security & GRC Manager
+2027-02,8-12 Feb,ISO 27001:2022 recertification audit (on site Reading and Basingstoke),ISO 27001,External audit,All,Head of Information Security
+2027-02,w/c 22 Feb,Executive ransomware tabletop exercise (R-01),ISO 27001; SOC 2; PCI DSS,Control activity,EV-23,Security Operations Lead
+2027-03,w/c 8 Mar,Six-monthly network security control rule review,PCI DSS; SOC 2; ISO 27001,Control activity,EV-13,Head of IT Infrastructure & Cloud
+2027-03,w/c 22 Mar,Annual policy review and approval at ISSG; Board Risk Committee cyber report,All,Governance,EV-01; EV-04,Information Security & GRC Manager
+2027-03,31 Mar,SOC 2 Type II period ends (1 Apr 2026 - 31 Mar 2027),SOC 2,External audit,All SOC 2 mapped,Information Security & GRC Manager
+2027-04,1 Apr,New SOC 2 period starts; bridge letter available to partners on request,SOC 2,Governance,—,Information Security & GRC Manager
+2027-04,w/c 5 Apr,Q1 user access reviews; ASV external scan (Q2); annual training campaign launch,SOC 2; ISO 27001; PCI DSS,Control activity,EV-07; EV-09; EV-15,IT Service Manager
+2027-04,12-30 Apr,SOC 2 Type II final fieldwork (Ashcombe & Pryce LLP),SOC 2,External audit,All SOC 2 mapped,Information Security & GRC Manager
+2027-05,by 14 May,Close recertification audit minor nonconformities (if any) - evidence to certification body,ISO 27001,External audit,As raised,Information Security & GRC Manager
+2027-05,w/c 17 May,Annual disaster recovery exercise for PolicyCore and ClaimsHub (R-09),SOC 2; ISO 27001,Control activity,EV-24,Head of IT Infrastructure & Cloud
+2027-06,w/c 7 Jun,"Annual penetration tests: external, internal, segmentation, Customer Portal, Partner Platform",PCI DSS; SOC 2; ISO 27001,Control activity,EV-17,Security Architect
+2027-06,mid Jun,SOC 2 Type II report issued; distributed to partners under NDA,SOC 2,External audit,—,Information Security & GRC Manager
+2027-06,w/c 21 Jun,Cyber Essentials Plus renewal assessment,Cyber Essentials Plus,External audit,EV-11; EV-15; EV-16; EV-18,Head of IT Infrastructure & Cloud
+2027-07,w/c 5 Jul,Q2 user access reviews; ASV external scan (Q3); annual PCI DSS scope confirmation,PCI DSS; SOC 2; ISO 27001,Control activity,EV-08; EV-09; EV-15,Information Security & GRC Manager
+2027-08,w/c 2 Aug,PCI DSS evidence collection and readiness review with QSA,PCI DSS,Evidence collection,All PCI DSS mapped,Information Security & GRC Manager
+2027-09,w/c 6 Sep,Six-monthly network security control rule review,PCI DSS; SOC 2; ISO 27001,Control activity,EV-13,Head of IT Infrastructure & Cloud
+2027-09,13-24 Sep,PCI DSS v4.0.1 on-site assessment (Holloway Assurance LLP),PCI DSS,External audit,All PCI DSS mapped,Head of Information Security
+2027-10,w/c 4 Oct,Q3 user access reviews; ASV external scan (Q4); ROC and AOC issued to acquirer,PCI DSS; SOC 2; ISO 27001,Control activity,EV-09; EV-15,IT Service Manager
+2027-10,w/c 18 Oct,ISMS internal audit starts (runs to mid November),ISO 27001,Internal audit,All ISO mapped,Head of Internal Audit
+2027-11,w/c 8 Nov,SOC 2 interim testing for the 2027-28 period,SOC 2,External audit,All SOC 2 mapped,Information Security & GRC Manager
+2027-11,end Nov,Quarterly cyber risk register review,ISO 27001; SOC 2; PCI DSS,Governance,EV-02,Information Security & GRC Manager

@@ -246,7 +246,7 @@ Projects cite these codes as evidence.
 | ISMS-REC-01 | Statement of Applicability | Information Security & GRC Manager | Nov 2026 |
 | ISMS-REC-02 | Cyber Risk Register | Information Security & GRC Manager | Nov 2026 |
 
-Evidence artefacts are numbered **EV-01 to EV-25** and defined in
+Evidence artefacts are numbered **EV-01 to EV-26** and defined in
 [Project 5](../05-evidence-map/evidence-map.csv). Cyber risks are numbered
 **R-01 to R-15** and defined in [Project 2](../02-risk-register/risk-register.csv).
 
